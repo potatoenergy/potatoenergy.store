@@ -1,3 +1,3 @@
-# potatoenergy.site
+# potatoenergy.store
 
-Potato Energy Public Site
+Potato Energy Public Store
