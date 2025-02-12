@@ -1,0 +1,126 @@
+---
+baseURL: https://potatoenergy.store/
+buildDrafts: false
+buildExpired: false
+buildFuture: false
+defaultContentLanguage: ru
+enableEmoji: true
+copyright: '© 2023-2024 **[Potato Energy Team](https://potatoenergy.ru/)**'
+enableInlineShortcodes: true
+enableRobotsTXT: true
+languages:
+  en:
+    languageName: ':uk:'
+    menu:
+      main:
+        - name: Main project
+          params:
+            external: true
+          url: https://potatoenergy.ru/
+    params:
+      homeInfoParams:
+        Content: >
+          🥔 You are welcomed by the team at **potatoenergy** - your key to a new level of digital experience. We created this place to bring together people who value innovation and progress.
+
+          - **Our store** is a gateway to a world of endless possibilities, where you can find everything you need to make your digital life brighter and more interesting.
+
+          - We believe that technology should be accessible and understandable to everyone.
+          That's why we've gathered here the best digital products to help you unlock your potential and make every day more exciting.
+
+        Title: Potato Shop
+      title: English
+    weight: 1
+  ru:
+    languageName: ':ru:'
+    menu:
+      main:
+        - name: Основной проект
+          params:
+            external: true
+          url: https://potatoenergy.ru/
+    params:
+      homeInfoParams:
+        Content: >
+          🥔 Вас приветствует команда **potatoenergy** - ваш ключ к новому уровню цифрового опыта. Мы создали это место, чтобы объединить людей, которые ценят инновации и прогресс.
+
+          - **Наш магазин** - это ворота в мир бесконечных возможностей, где вы можете найти все, что нужно для того, чтобы сделать вашу цифровую жизнь ярче и интереснее.
+
+          - Мы верим, что технологии должны быть доступными и понятными каждому.
+          Поэтому мы собрали здесь лучшие цифровые продукты, которые помогут вам раскрыть свой потенциал и сделать каждый день более увлекательным.
+
+        Title: Картофельный Магазин
+      title: Русский
+    weight: 2
+mainsections: ["discord", "spotify", "steam", "telegram"]
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
+minify:
+  disableXML: true
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+# paginate: 5
+params:
+  logo:
+    text: "Potato Energy Store"
+    iconHeight: 35
+    icon: images/icon.png
+  assets:
+    favicon: "favicon.ico"
+    favicon16x16: "favicon-16x16.png"
+    favicon32x32: "favicon-32x32.png"
+    apple_touch_icon: "apple-touch-icon.png"
+  EnableImageZoom: true
+  EnableInstantClick: true
+  ShowAllPagesInArchive: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowPageNums: true
+  ShowPostNavLinks: true
+  ShowReadingTime: true
+  ShowRssButtonInSectionTermList: true
+  ShowShareButtons: false
+  ShowToc: true
+  ShowWordCount: true
+  TocOpen: true
+  TocSide: "right"
+  analytics:
+    # google:
+    #   SiteVerificationTag: "G-BGZ8M8M6HN"
+    yandex:
+      SiteVerificationTag: '98226905'
+  assets:
+    disableHLJS: true
+  author: ["Potato Energy"]
+  comments: true
+  dateFormat: 02 Jan 2006
+  defaultTheme: auto
+  description: Potato Energy - Откройте для мира потенциал картофеля вместе с нами!
+  disableSpecial1stPost: false
+  disableThemeToggle: false
+  displayFullLangName: true
+  env: production
+  useCustomAnalytics: false
+  fuseOpts:
+    distance: 1000
+    isCaseSensitive: false
+    keys: ["title", "permalink", "summary", "content"]
+    location: 0
+    minMatchCharLength: 0
+    shouldSort: true
+    threshold: 0.4
+  images: ["images/papermod-cover.png"]
+pygmentsUseClasses: true
+services:
+  instagram:
+    disableInlineCSS: true
+  twitter:
+    disableInlineCSS: true
+theme: ["PaperModX"]
+title: Potato Energy Store
